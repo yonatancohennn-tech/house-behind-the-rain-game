@@ -13,6 +13,7 @@ Explore a Victorian manor, solve riddles and ride a horse, with a white seal pup
 ## Play
 
 - [Website](https://yonatancohennn-tech.github.io/house-behind-the-rain-game/en.html) with the trailer and soundtrack
+- [Trailer on YouTube](https://youtu.be/mYa90RuHkk8)
 Status: in preparation for Android.
 
 This repository holds the game’s website. By Yonatan Cohen.
